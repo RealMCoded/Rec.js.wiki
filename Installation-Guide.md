@@ -1,0 +1,45 @@
+### A video guide will be coming out soon!
+
+Installing Rec.js is easy, but requires you to run a few commands to get started.
+
+## Part 1: Installing node.js
+
+*[Click here if you already have node.js installed]()*
+
+***This part of the tutorial will come later!***
+
+## Part 2: Downloading and preparing Rec.js for use!
+
+Now that you have node.js installed, you can now download Rec.js and get it ready for use!
+
+### Part 2.1: Pick your version!
+
+There are multiple versions of Rec.js you can choose from.
+
+**Note: Stable and Pre links do not work at the moment.**
+
+- [Latest Stable Release]() - The current stable release of Rec.js. The most stable offering. **Recommended** 
+- [Latest Pre Release]() - The next version of Rec.js. Contains new features and is not as stable.
+- [Latest Developer Release](https://github.com/RealMCoded/Rec.js/archive/refs/heads/master.zip) - Contains features that come out as soon as they are added. The least stable version with untested code. **Use at your own risk!**
+
+If you have `[git](https://git-scm.com/)` installed, you can clone the project by running `git clone https://github.com/RealMCoded/Rec.js`
+
+### Part 2.2: Extract your download!
+
+*If you used git, skip this step!*
+
+Depending on what version you downloaded, your downloaded file will be called something different. No matter the case, the file will still have "Rec.js" in the name at the beginning.
+
+Extract the folder that is in the ZIP file to a memorable location.
+
+### Part 2.3: Install the requirements!
+
+Now that you have the files for Rec.js on your computer, it's time to install the files that are required to make it work!
+
+This part requires you top enter the terminal! Scary!
+
+To launch the terminal, you can either right click inside the directory where Rec.js is and click "Open in Terminal". It does not matter if your terminal is in PowerShell or Command Prompt mode.
+
+With the terminal open, you can now run the command `npm i` to install all requirements.
+
+If you get the error code `ENOENT`, you probably don't have the terminal open in the same location as Rec.js.
