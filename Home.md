@@ -1,3 +1,3 @@
-Welcome to the RecNet.js wiki!
+Welcome to the Rec.js wiki!
 
 This wiki is still a work in progress!
