@@ -22,7 +22,9 @@ There are multiple versions of Rec.js you can choose from.
 - [Latest Pre Release]() - The next version of Rec.js. Contains new features and is not as stable.
 - [Latest Developer Release](https://github.com/RealMCoded/Rec.js/archive/refs/heads/master.zip) - Contains features that come out as soon as they are added. The least stable version with untested code. **Use at your own risk!**
 
-If you have `[git](https://git-scm.com/)` installed, you can clone the project by running `git clone https://github.com/RealMCoded/Rec.js`
+If you have [`git`](https://git-scm.com/) installed, you can clone the project by running `git clone https://github.com/RealMCoded/Rec.js`.
+
+*note: using git will download the Developer release*
 
 ### Part 2.2: Extract your download!
 
@@ -43,3 +45,9 @@ To launch the terminal, you can either right click inside the directory where Re
 With the terminal open, you can now run the command `npm i` to install all requirements.
 
 If you get the error code `ENOENT`, you probably don't have the terminal open in the same location as Rec.js.
+
+## Part 3: Running
+
+To start the program, run the following command in the terminal: `npm run rec.js`. This will run the EZ-Menu which allows you to get quick access to the config utility and to start the server.
+
+If you want to skip the EZ-Menu, there are ways to access the functions without it. Check out [Command Line Arguments]() for more information.
