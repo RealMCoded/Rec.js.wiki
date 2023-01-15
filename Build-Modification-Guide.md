@@ -1,6 +1,6 @@
 **This guide only works for builds up to December 2018. Any builds made after then will not work with this method.**
 
-# Step 1: Gathering Tools
+# Step 0: Gathering Tools
 
 For this guide, you will need:
 
@@ -8,8 +8,17 @@ For this guide, you will need:
 
 - C# Decompiler ([dnSpy](https://github.com/dnSpy/dnSpy/releases/tag/v6.1.8))
 
-- A Photon PUN Server ([Free for 25 CCUs](https://www.photonengine.com/pun))
+- A Photon PUN Server ([You can get one here for free for 25 CCUs](https://www.photonengine.com/pun))
 
-- A Photon Voice Server ([Free for 25 CCUs](https://www.photonengine.com/voice))
+- A Photon Voice Server ([You can get one here for free for 25 CCUs](https://www.photonengine.com/voice))
+
+- A Build of your choice (*Build download guide coming soon*)
 
 *note: these are the tools I recommend, but you may exchange one for another.*
+
+This is not a guide on how to install these tools
+
+# Step 1: Modifying the Photon Servers
+
+# Step 2: Change RecNet domains
+
