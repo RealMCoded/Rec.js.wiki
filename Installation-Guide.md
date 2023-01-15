@@ -50,4 +50,4 @@ If you get the error code `ENOENT`, you probably don't have the terminal open in
 
 To start the program, run the following command in the terminal: `npm run rec.js`. This will run the EZ-Menu which allows you to get quick access to the config utility and to start the server.
 
-If you want to skip the EZ-Menu, there are ways to access the functions without it. Check out [Command Line Arguments]() for more information.
+If you want to skip the EZ-Menu, there are ways to access the functions without it. Check out [Command Line Arguments](https://github.com/RealMCoded/Rec.js/wiki/Command-Line-Arguments) for more information.
