@@ -2,17 +2,17 @@
 
 Installing Rec.js is easy, but requires you to run a few commands to get started.
 
-## Part 1: Installing node.js
+# Part 1: Installing node.js
 
 *[Click here if you already have node.js installed]()*
 
 ***This part of the tutorial will come later!***
 
-## Part 2: Downloading and preparing Rec.js for use!
+# Part 2: Downloading and preparing Rec.js for use!
 
 Now that you have node.js installed, you can now download Rec.js and get it ready for use!
 
-### Part 2.1: Pick your version!
+## Part 2.1: Pick your version!
 
 There are multiple versions of Rec.js you can choose from.
 
@@ -26,7 +26,7 @@ If you have [`git`](https://git-scm.com/) installed, you can clone the project b
 
 *note: using git will download the Developer release*
 
-### Part 2.2: Extract your download!
+## Part 2.2: Extract your download!
 
 *If you used git, skip this step!*
 
@@ -34,7 +34,7 @@ Depending on what version you downloaded, your downloaded file will be called so
 
 Extract the folder that is in the ZIP file to a memorable location.
 
-### Part 2.3: Install the requirements!
+## Part 2.3: Install the requirements!
 
 Now that you have the files for Rec.js on your computer, it's time to install the files that are required to make it work!
 
@@ -46,7 +46,7 @@ With the terminal open, you can now run the command `npm i` to install all requi
 
 If you get the error code `ENOENT`, you probably don't have the terminal open in the same location as Rec.js.
 
-## Part 3: Running
+# Part 3: Running
 
 To start the program, run the following command in the terminal: `npm run rec.js`. This will run the EZ-Menu which allows you to get quick access to the config utility and to start the server.
 
