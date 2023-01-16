@@ -4,7 +4,7 @@ Installing Rec.js is easy, but requires you to run a few commands to get started
 
 # Part 1: Installing node.js
 
-*[Click here if you already have node.js installed]()*
+*If you already have node installed, go to [Step 2](#part-2-downloading-and-preparing-recjs-for-use)!*
 
 ***This part of the tutorial will come later!***
 
