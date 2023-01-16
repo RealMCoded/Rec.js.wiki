@@ -12,7 +12,7 @@ For this guide, you will need:
 
 - A Photon Voice Server ([You can get one here for free for 25 CCUs](https://www.photonengine.com/voice))
 
-- A Build of your choice (*Build download guide coming soon*)
+- A Build of your choice ([Wiki: How to download builds](https://github.com/RealMCoded/Rec.js/wiki/How-to-download-builds))
 
 *note: these are the tools I recommend, but you may exchange one for another.*
 
