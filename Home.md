@@ -1,3 +1,8 @@
-Welcome to the Rec.js wiki!
+<div align="center">
+<img src="https://github.com/RealMCoded/Rec.js/blob/master/logo/coach-only.png" width="128px" height="140px" alt="A yellow Rec Room logo.">
 
-This wiki is still a work in progress!
+# Rec.js Wiki
+</div>
+
+**Welcome to the Rec.js Wiki!**
+
