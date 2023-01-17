@@ -16,10 +16,10 @@ Now that you have node.js installed, you can now download Rec.js and get it read
 
 There are multiple versions of Rec.js you can choose from.
 
-**Note: Stable and Pre links do not work at the moment.**
+**Note: The stable link does not work at the moment.**
 
 - [Latest Stable Release]() - The current stable release of Rec.js. The most stable offering. **Recommended** 
-- [Latest Pre Release]() - The next version of Rec.js. Contains new features and is not as stable.
+- [Latest Pre Release](https://realmcoded.github.io/Rec.js/download/pre.html) - The next version of Rec.js. Contains new features and is not as stable.
 - [Latest Developer Release](https://github.com/RealMCoded/Rec.js/archive/refs/heads/master.zip) - Contains features that come out as soon as they are added. The least stable version with untested code. **Use at your own risk!**
 
 If you have [`git`](https://git-scm.com/) installed, you can clone the project by running `git clone https://github.com/RealMCoded/Rec.js`.
