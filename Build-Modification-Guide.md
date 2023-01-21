@@ -1,6 +1,6 @@
 **This guide only works for builds up to December 2018. Any builds made after then will not work with this method.**
 
-# Step 0: Gathering Tools
+# Gathering Tools
 
 For this guide, you will need:
 
