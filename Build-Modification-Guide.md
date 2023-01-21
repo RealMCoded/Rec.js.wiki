@@ -14,11 +14,11 @@ For this guide, you will need:
 
 - A Build of your choice ([Wiki: How to download builds](https://github.com/RealMCoded/Rec.js/wiki/How-to-download-builds))
 
-*note: these are the tools I recommend, but you may exchange one for another.*
+*note: these are the tools I recommend, but you may exchange one for another that does the same job.*
 
 This is not a guide on how to install these tools
 
-# Step 1: Modifying the Photon Servers
+# How to edit the Photon Servers
 
-# Step 2: Change RecNet domains
+# How to edit the RecNet Servers
 
