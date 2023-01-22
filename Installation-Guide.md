@@ -1,5 +1,3 @@
-### A video guide will be coming out soon!
-
 Installing Rec.js is easy, but requires you to run a few commands to get started.
 
 # Part 1: Installing node.js
@@ -55,9 +53,7 @@ Now that you have node.js installed, you can now download Rec.js and get it read
 
 There are multiple versions of Rec.js you can choose from.
 
-**Note: The stable link does not work at the moment.**
-
-- [Latest Stable Release]() - The current stable release of Rec.js. The most stable offering. **Recommended** 
+- [Latest Stable Release](https://realmcoded.github.io/Rec.js/download/stable.html) - The current stable release of Rec.js. The most stable offering. **Recommended** 
 - [Latest Pre Release](https://realmcoded.github.io/Rec.js/download/pre.html) - The next version of Rec.js. Contains new features and is not as stable.
 - [Latest Developer Release](https://github.com/RealMCoded/Rec.js/archive/refs/heads/master.zip) - Contains features that come out as soon as they are added. The least stable version with untested code. **Use at your own risk!**
 
