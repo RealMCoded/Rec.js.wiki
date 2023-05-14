@@ -6,3 +6,5 @@
 
 **Welcome to the Rec.js Wiki!**
 
+## [Get started here! (Installation Guide)](https://github.com/RealMCoded/Rec.js/wiki/Installation-Guide)
+
