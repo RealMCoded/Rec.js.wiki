@@ -4,9 +4,9 @@
 
 For this guide, you will need:
 
-- A Hex Editor ([HxD](https://mh-nexus.de/en/hxd/))
+- A Hex Editor ([HxD](https://mh-nexus.de/en/hxd/)) (for changing the photon servers)
 
-- C# Decompiler ([dnSpy](https://github.com/dnSpy/dnSpy/releases/tag/v6.1.8))
+- C# Decompiler ([dnSpy](https://github.com/dnSpy/dnSpy/releases/tag/v6.1.8)) (for changingthe recnet api)
 
 - A Photon PUN Server ([You can get one here for free for 25 CCUs](https://www.photonengine.com/pun))
 
