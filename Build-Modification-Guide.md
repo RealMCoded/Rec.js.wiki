@@ -20,5 +20,7 @@ This is not a guide on how to install these tools
 
 # How to edit the Photon Servers
 
+**For now, read [this reply for a partial tutorial](https://github.com/RealMCoded/Rec.js/discussions/6#discussioncomment-6346196)**
+
 # How to edit the RecNet Servers
 
