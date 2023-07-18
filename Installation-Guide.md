@@ -73,7 +73,7 @@ Extract the folder that is in the ZIP file to a memorable location.
 
 Now that you have the files for Rec.js on your computer, it's time to install the files that are required to make it work!
 
-This part requires you top enter the terminal! Scary!
+There are 2 ways to do this. With the install script that is included in the package or with typing the commands in the terminal. This part goes over the install process with a terminal.
 
 To launch the terminal, you can either right click inside the directory where Rec.js is and click "Open in Terminal". It does not matter if your terminal is in PowerShell or Command Prompt mode.
 
